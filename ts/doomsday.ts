@@ -57,7 +57,7 @@ function weekday(doomsdayNum: number): string {
 //
 
 // Get elements
-const yearSelect = document.getElementById("yearSelect") as HTMLSelectElement;
+const yearSelect = document.getElementById("year-select") as HTMLSelectElement;
 const submitBtn = document.getElementById("submitButton") as HTMLButtonElement;
 const yearReit = document.getElementById("yearReiteration") as HTMLSpanElement;
 const leapDisplay = document.getElementById("leapDisplay") as HTMLSpanElement;
