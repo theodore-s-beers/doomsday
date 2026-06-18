@@ -1,10 +1,12 @@
 {
   "scripts": {
     "build": "esbuild ts/doomsday.ts --minify --sourcemap --outfile=js/doomsday.min.js",
-    "format": "prettier --write ."
+    "format": "oxfmt",
+    "lint": "oxfmt --check && oxlint"
   },
   "devDependencies": {
     "esbuild": "^0.28.1",
-    "prettier": "^3.8.4"
+    "oxfmt": "^0.55.0",
+    "oxlint": "^1.70.0"
   }
 }

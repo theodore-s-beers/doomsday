@@ -48,16 +48,7 @@ function doomsday(year: number): number {
 
 // Function to associate results with weekdays
 function weekday(doomsdayNum: number): string {
-  const weekdays = [
-    "Saturday",
-    "Sunday",
-    "Monday",
-    "Tuesday",
-    "Wednesday",
-    "Thursday",
-    "Friday",
-  ];
-
+  const weekdays = ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
   return weekdays[doomsdayNum % 7];
 }
 
@@ -89,9 +80,7 @@ function doom() {
 
   yearSelect.value = String(year); // In case adjusted
   yearReit.innerHTML = String(year);
-  leapDisplay.innerHTML = isLeap
-    ? "<strong>is</strong>"
-    : "is <strong>not</strong>";
+  leapDisplay.innerHTML = isLeap ? "<strong>is</strong>" : "is <strong>not</strong>";
   janDate.innerText = isLeap ? "4" : "3";
   febDate.innerText = isLeap ? "29" : "28";
 
