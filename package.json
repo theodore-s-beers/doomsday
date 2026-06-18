@@ -1,4 +1,14 @@
 {
+  "name": "doomsday",
+  "private": true,
+  "description": "Calculate Doomsday for a given year, following Conway's algorithm",
+  "homepage": "https://www.theobeers.com/doomsday/",
+  "license": "MIT",
+  "author": "T. S. Beers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theodore-s-beers/doomsday.git"
+  },
   "scripts": {
     "build": "esbuild ts/doomsday.ts --minify --sourcemap --outfile=js/doomsday.min.js",
     "check": "tsgo",
