@@ -1,10 +1,12 @@
 {
   "scripts": {
     "build": "esbuild ts/doomsday.ts --minify --sourcemap --outfile=js/doomsday.min.js",
+    "check": "tsgo",
     "format": "oxfmt",
     "lint": "oxfmt --check && oxlint"
   },
   "devDependencies": {
+    "@typescript/native-preview": "7.0.0-dev.20260617.2",
     "esbuild": "^0.28.1",
     "oxfmt": "^0.55.0",
     "oxlint": "^1.70.0"
