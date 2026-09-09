@@ -16,12 +16,12 @@
     "lint": "oxfmt --check && oxlint && stylelint css/styles.css"
   },
   "devDependencies": {
-    "@typescript/native-preview": "7.0.0-dev.20260617.2",
-    "esbuild": "^0.28.1",
-    "oxfmt": "^0.55.0",
-    "oxlint": "^1.70.0",
-    "stylelint": "^17.13.0",
+    "@typescript/native-preview": "7.0.0-dev.20260707.2",
+    "esbuild": "^0.28.2",
+    "oxfmt": "^0.67.0",
+    "oxlint": "^1.82.0",
+    "stylelint": "^17.15.0",
     "stylelint-config-standard": "^40.0.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
